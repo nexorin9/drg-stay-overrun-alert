@@ -1,0 +1,23 @@
+{
+  "name": "drg-stay-overrun-alert",
+  "version": "1.0.0",
+  "description": "DRG/DIP住院天数超标预警工具",
+  "scripts": {
+    "start": "python -m src scan-all --demo",
+    "scan": "python -m src scan-all",
+    "test": "pytest tests/ -v"
+  },
+  "keywords": [
+    "drg",
+    "hospital",
+    "alert",
+    "medical"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "openai": ">=1.0.0",
+    "pyyaml": ">=6.0"
+  },
+  "devDependencies": {}
+}

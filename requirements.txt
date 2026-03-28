@@ -1,0 +1,4 @@
+pytest
+pyyaml
+faker
+openai
